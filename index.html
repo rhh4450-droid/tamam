@@ -1,1 +1,59 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=beit-aljamr/"><title>TAMAM</title></head><body><a href="beit-aljamr/">beit-aljamr</a></body></html>
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نماذج مواقع | Website samples</title>
+<meta name="description" content="ثلاثة نماذج مواقع: مطعم مشويات، شركة حدائق، وماركة تمور. Three website samples.">
+<meta property="og:title" content="نماذج مواقع | Website samples">
+<meta property="og:image" content="wadleen/share.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #f4f1ec; --ink: #1d1a17; --muted: #6b645c; --line: #ddd6cc; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.6 "Readex Pro", system-ui, sans-serif; }
+  .wrap { width: min(1280px, 100% - 48px); margin: 0 auto; padding: 72px 0 56px; }
+  h1 { font-weight: 500; font-size: clamp(30px, 4vw, 48px); line-height: 1.15; margin: 0 0 8px; }
+  .lead { color: var(--muted); margin: 0 0 48px; max-width: 46ch; }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .card { display: block; color: inherit; text-decoration: none; }
+  .card__pic { border-radius: 14px; overflow: hidden; aspect-ratio: 16 / 10; background: var(--line); }
+  .card__pic img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; transition: transform .4s ease; }
+  .card:hover .card__pic img, .card:focus-visible .card__pic img { transform: scale(1.03); }
+  .card h2 { font-weight: 500; font-size: 21px; margin: 16px 0 2px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .card span.go { display: inline-block; margin-top: 10px; font-weight: 500; font-size: 15px; border-bottom: 1px solid var(--line); transition: border-color .2s; }
+  .card:hover span.go { border-color: currentColor; }
+  .card:focus-visible { outline: 2px solid var(--ink); outline-offset: 6px; border-radius: 14px; }
+  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; gap: 40px; } .wrap { padding-top: 48px; } }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>نماذج مواقع</h1>
+  <p class="lead">ثلاثة مواقع كاملة، تشتغل على الحاسبة والجوال.<br><span lang="en" dir="ltr">Three complete sites, desktop and mobile.</span></p>
+  <div class="grid">
+    <a class="card" href="beit-aljamr/">
+      <div class="card__pic"><img src="beit-aljamr/share.jpg" alt="الشاشة الأولى من موقع بيت الجمر" width="1440" height="900"></div>
+      <h2>بيت الجمر</h2>
+      <p>مطعم مشويات على الفحم في الرياض، عربي</p>
+      <span class="go">افتح الموقع ←</span>
+    </a>
+    <a class="card" href="tarnwick/" lang="en" dir="ltr">
+      <div class="card__pic"><img src="tarnwick/share.jpg" alt="First screen of the Tarnwick site" width="1440" height="900" loading="lazy"></div>
+      <h2>Tarnwick</h2>
+      <p>Garden design and build in Bristol, English</p>
+      <span class="go">Open the site →</span>
+    </a>
+    <a class="card" href="wadleen/">
+      <div class="card__pic"><img src="wadleen/share.jpg" alt="الشاشة الأولى من موقع تمور وادلين" width="1440" height="900" loading="lazy"></div>
+      <h2>تمور وادلين</h2>
+      <p>ماركة تمور من القصيم تبيع أونلاين، عربي</p>
+      <span class="go">افتح الموقع ←</span>
+    </a>
+  </div>
+</main>
+</body>
+</html>
